@@ -88,3 +88,16 @@ function showProject(p) {
 // load saved projects on page refresh
 let saved = JSON.parse(localStorage.getItem("devdeckProjects")) || [];
 saved.forEach(showProject);
+
+// contact form - opens gmail with message ready
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  let name = document.getElementById("cName").value;
+  let email = document.getElementById("cEmail").value;
+  let msg = document.getElementById("cMsg").value;
+
+  let subject = encodeURIComponent("Message from DevDeck - " + name);
+  let body = encodeURIComponent(msg + "\n\nFrom: " + name + " (" + email + ")");
+
+  window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=kaustubhbendre0@gmail.com&su=${subject}&body=${body}`, "_blank");
+});
