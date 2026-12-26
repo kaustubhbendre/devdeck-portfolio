@@ -87,12 +87,13 @@
   <p>I am open to internships and full-time opportunities.</p>
   <p>Email: kaustubhbendre0@gmail.com</p>
 
-  <form id="contactForm">
-    <input id="cName" placeholder="Your Name" required><br><br>
-    <input id="cEmail" type="email" placeholder="Your Email" required><br><br>
-    <textarea id="cMsg" placeholder="Your Message" rows="4" required></textarea><br><br>
-    <button type="submit">Send Message</button>
-  </form>
+  <form id="contactForm" action="https://formspree.io/f/xrpkrygp" method="POST">
+  <input id="cName" name="name" placeholder="Your Name" required><br><br>
+  <input id="cEmail" name="email" type="email" placeholder="Your Email" required><br><br>
+  <textarea id="cMsg" name="message" placeholder="Your Message" rows="4" required></textarea><br><br>
+  <button type="submit" id="sendBtn">Send Message</button>
+  <p id="formMsg"></p>
+</form>
 
   <br>
   <a href="assets/resume.pdf" download>

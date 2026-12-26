@@ -89,15 +89,31 @@ function showProject(p) {
 let saved = JSON.parse(localStorage.getItem("devdeckProjects")) || [];
 saved.forEach(showProject);
 
-// contact form - opens gmail with message ready
-document.getElementById("contactForm").addEventListener("submit", function(e) {
+// contact form - direct send with formspree, no redirect
+document.getElementById("contactForm").addEventListener("submit", async function(e) {
   e.preventDefault();
-  let name = document.getElementById("cName").value;
-  let email = document.getElementById("cEmail").value;
-  let msg = document.getElementById("cMsg").value;
+  const form = e.target;
+  const btn = document.getElementById("sendBtn");
+  const msg = document.getElementById("formMsg");
 
-  let subject = encodeURIComponent("Message from DevDeck - " + name);
-  let body = encodeURIComponent(msg + "\n\nFrom: " + name + " (" + email + ")");
+  btn.textContent = "Sending...";
+  btn.disabled = true;
 
-  window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=kaustubhbendre0@gmail.com&su=${subject}&body=${body}`, "_blank");
+  const response = await fetch(form.action, {
+    method: "POST",
+    body: new FormData(form),
+    headers: { "Accept": "application/json" }
+  });
+
+  if (response.ok) {
+    msg.textContent = "Message sent successfully. I will reply soon.";
+    msg.style.color = "#38bdf8";
+    form.reset();
+  } else {
+    msg.textContent = "Something went wrong. Please email me directly.";
+    msg.style.color = "red";
+  }
+
+  btn.textContent = "Send Message";
+  btn.disabled = false;
 });
