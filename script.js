@@ -72,7 +72,7 @@ document.getElementById("addProjectBtn").onclick = function() {
   alert("Project added successfully");
 };
 
-function showProject(p) {
+function showProject(p, index) {
   let card = document.createElement("div");
   card.className = "card";
   card.innerHTML = `
@@ -81,13 +81,21 @@ function showProject(p) {
     <span>${p.tech}</span>
     <br><br>
     <a href="${p.link}" target="_blank"><button>GitHub</button></a>
+    <button onclick="deleteProject(${index})" style="background:#ef4444;">Delete</button>
   `;
   document.querySelector(".project-container").appendChild(card);
 }
 
+function deleteProject(index) {
+  let projects = JSON.parse(localStorage.getItem("devdeckProjects")) || [];
+  projects.splice(index, 1);
+  localStorage.setItem("devdeckProjects", JSON.stringify(projects));
+  location.reload();
+}
+
 // load saved projects on page refresh
 let saved = JSON.parse(localStorage.getItem("devdeckProjects")) || [];
-saved.forEach(showProject);
+saved.forEach((p, i) => showProject(p, i));
 
 // contact form - direct send with formspree, no redirect
 document.getElementById("contactForm").addEventListener("submit", async function(e) {
