@@ -68,7 +68,7 @@ document.getElementById("addProjectBtn").onclick = function() {
   projects.push(project);
   localStorage.setItem("devdeckProjects", JSON.stringify(projects));
 
-  showProject(project);
+  location.reload();
   alert("Project added successfully");
 };
 
