@@ -227,7 +227,6 @@ button:hover {
   background-color: #7c3aed;
   height: 10px;
   border-radius: 20px;
-  animation: fillBar 1.2s ease both;
 }
 
 @keyframes fillBar {
@@ -324,4 +323,15 @@ footer {
 
 .card.show:hover {
   transform: translateY(-8px);
+}
+
+/* skill bar animation on scroll */
+.fill {
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 1.2s ease;
+}
+
+.skills.show .fill {
+  transform: scaleX(1);
 }

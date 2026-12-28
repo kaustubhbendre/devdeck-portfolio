@@ -34,3 +34,14 @@ let observer = new IntersectionObserver(function (entries) {
 cards.forEach(function (card) {
   observer.observe(card);
 });
+
+// skills animation on scroll
+let skillsSection = document.querySelector(".skills");
+
+let skillObserver = new IntersectionObserver(function (entries) {
+  if (entries[0].isIntersecting) {
+    skillsSection.classList.add("show");
+  }
+});
+
+skillObserver.observe(skillsSection);
