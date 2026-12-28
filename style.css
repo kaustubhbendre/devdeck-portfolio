@@ -354,3 +354,12 @@ footer {
 .skills.show .fill {
   transform: scaleX(1);
 }
+
+/* card hover */
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
