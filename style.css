@@ -152,7 +152,6 @@ button:hover {
   border-radius: 15px;
   border: 1px solid #2a2a3d;
   transition: 0.3s;
-  animation: fadeUp 0.9s ease both;
 }
 
 .card:nth-child(2) {
@@ -309,4 +308,20 @@ footer {
   .contact {
     padding: 40px 20px;
   }
+}
+
+/* card will come from downon scroll */
+.card {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: 0.7s ease;
+}
+
+.card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card.show:hover {
+  transform: translateY(-8px);
 }

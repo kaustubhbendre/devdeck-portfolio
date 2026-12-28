@@ -19,3 +19,18 @@ function typing() {
 }
 
 typing();
+
+// animation when scrolling
+let cards = document.querySelectorAll(".card");
+
+let observer = new IntersectionObserver(function (entries) {
+  entries.forEach(function (entry) {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+    }
+  });
+});
+
+cards.forEach(function (card) {
+  observer.observe(card);
+});
