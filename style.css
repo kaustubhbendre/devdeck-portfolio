@@ -321,6 +321,13 @@ footer {
   }
 }
 
+@media (max-width: 768px) {
+  .card {
+    width: 100%;
+    max-width: 340px;
+  }
+}
+
 /* card will come from downon scroll */
 .card {
   opacity: 0;
