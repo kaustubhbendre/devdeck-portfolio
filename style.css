@@ -35,7 +35,7 @@ nav a:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 80px 60px;
+  padding: 60px 60px 30px;
 }
 
 .hello {
