@@ -236,3 +236,77 @@ button:hover {
     width: 0;
   }
 }
+
+/* contact section */
+.contact {
+  padding: 60px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  color: #cbd5e1;
+  margin-bottom: 12px;
+}
+
+.contact input,
+.contact textarea {
+  width: 90%;
+  max-width: 420px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background-color: #141422;
+  color: white;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  outline: none;
+  border-color: #7c3aed;
+}
+
+footer {
+  text-align: center;
+  padding: 22px;
+  color: #94a3b8;
+  border-top: 1px solid #1e293b;
+}
+
+/* for mobile */
+@media (max-width: 768px) {
+  nav {
+    padding: 20px;
+  }
+
+  nav a {
+    margin-left: 14px;
+    font-size: 14px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero img {
+    margin-top: 30px;
+    width: 200px;
+    height: 200px;
+  }
+
+  .projects,
+  .skills,
+  .contact {
+    padding: 40px 20px;
+  }
+}
