@@ -1,132 +1,44 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title>DevDeck | Kaustubh Bendre</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <nav>
-            <h2>DevDeck</h2>
-            <div>
-                <a href="#projects">Projects</a>
-                <a href="#skills">Skills</a>
-                <a href="#contact">Contact</a>
-                <button id ="adminBtn">Admin Login</button>
-            </div>
-        </nav>
 
-        <section class = "hero">
-        <div>
-            <p> Hi, I'm Kaustubh Bendre</p>
-            <h1>I am a <span id="typing"></span></h1>
-            <h3>Welcome to my portfolio website! I am a passionate and skilled full stack developer with expertise in building dynamic and responsive web applications. Explore my projects, skills, and get in touch with me to collaborate on exciting opportunities.</h3>
-            <p>Feel free to reach out to me via email or connect with me on LinkedIn. Let's create something amazing together!</p>
-            <a href="https://github.com/kaustubhbendre" target="_blank">
-  <button>GitHub</button>
-</a>
-<a href="assets/resume.pdf" download>
-  <button>Download Resume</button>
-</a>
-            
-        </div>
-        <img src="assets/profile.jpg" width="250">
-        </section>
+<head>
+  <title>Kaustubh Bendre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 
-        <section id="projects" class="projects">
-        <h2>My Projects</h2>
+<body>
 
-        <div class="project-container">
+  <nav>
+    <h2>DevDeck</h2>
+    <div>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
 
-        <div class="card">
-  <h3>Sentinel-AI</h3>
-  <p>Multi-agent support engine to monitor IT systems, detect anomalies, and search runbooks using RAG.</p>
-  <span>Python</span> <span>LangGraph</span> <span>Groq</span> <span>Pinecone</span>
-  <br><br>
-  <a href="https://github.com/kaustubhbendre" target="_blank"><button>GitHub</button></a>
-</div>
+  <section class="hero">
+    <div>
+      <p class="hello">Hi, my name is</p>
+      <h1>Kaustubh Bendre.</h1>
+      <h2>I am a <span id="typing"></span></h2>
+      <p class="about">
+        I am in my final year of BSc IT. Right now I am learning
+        web development and making small projects to practice.
+        I mostly work with HTML, CSS, JavaScript and Python.
+      </p>
+      <a href="https://github.com/kaustubhbendre" target="_blank">
+        <button>GitHub</button>
+      </a>
+      <a href="assets/resume.pdf" download>
+        <button>Resume</button>
+      </a>
+    </div>
 
-<div class="card">
-  <h3>Oro-Care Dental Clinic</h3>
-  <p>Animated clinic website with booking system, admin dashboard, authentication, and Supabase database.</p>
-  <span>React</span> <span>Supabase</span> <span>Vercel</span>
-  <br><br>
-  <a href="https://github.com/kaustubhbendre" target="_blank"><button>GitHub</button></a>
-</div>
+    <img src="assets/profile.jpg">
+  </section>
 
-<div class="card">
-  <h3>Royal Stay Hotel Management</h3>
-  <p>Hotel management website built as a project-based learning task with server controls and data binding.</p>
-  <span>ASP.NET</span> <span>C#</span> <span>SQL</span>
-  <br><br>
-  <a href="https://github.com/kaustubhbendre" target="_blank"><button>GitHub</button></a>
-</div>
+  <script src="script.js"></script>
+</body>
 
-     </div>
-     </section>
-
-     <section id="skills" class="skills">
-  <h2>My Skills</h2>
-
-  <div class="skill-box">
-    <p>Python & JavaScript</p>
-<div class="bar"><div class="fill" style="width: 85%"></div></div>
-
-<p>React, HTML & CSS</p>
-<div class="bar"><div class="fill" style="width: 80%"></div></div>
-
-<p>SQL & Supabase</p>
-<div class="bar"><div class="fill" style="width: 75%"></div></div>
-
-<p>AI Agents - LangGraph & RAG</p>
-<div class="bar"><div class="fill" style="width: 70%"></div></div></div>
-  </div>
-</section>
-
-<section id="contact" class="contact">
-  <h2>Contact Me</h2>
-  <p>I am open to internships and full-time opportunities.</p>
-  <p>Email: kaustubhbendre0@gmail.com</p>
-
-  <form id="contactForm" action="https://formspree.io/f/xrpkrygp" method="POST">
-  <input id="cName" name="name" placeholder="Your Name" required><br><br>
-  <input id="cEmail" name="email" type="email" placeholder="Your Email" required><br><br>
-  <textarea id="cMsg" name="message" placeholder="Your Message" rows="4" required></textarea><br><br>
-  <button type="submit" id="sendBtn">Send Message</button>
-  <p id="formMsg"></p>
-</form>
-
-  <br>
-  <a href="assets/resume.pdf" download>
-    <button>Download Resume</button>
-  </a>
-</section>
-
-<footer>
-  <p>Made by Kaustubh Bendre | DevDeck 2026</p>
-</footer>
-
-<div id="loginModal" class="modal">
-  <div class="modal-box">
-    <h3>Admin Login</h3>
-    <input type="password" id="adminPassword" placeholder="Enter admin password">
-    <button id="loginBtn">Login</button>
-    <button id="closeLogin">Close</button>
-    <p id="loginMsg"></p>
-  </div>
-</div>
-
-<div id="addProjectBox" style="display:none; text-align:center; padding:30px;">
-  <h3>Add New Project</h3>
-  <input id="pTitle" placeholder="Project Title"><br><br>
-  <input id="pDesc" placeholder="Project Description"><br><br>
-  <input id="pTech" placeholder="Tech - React, Python"><br><br>
-  <input id="pLink" placeholder="GitHub Link"><br><br>
-  <button id="addProjectBtn">Add Project</button>
-  <button id="logoutBtn">Logout</button>
-</div>
-
-<script src="script.js"></script>
-    </body>
 </html>
-
-        
