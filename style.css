@@ -13,8 +13,12 @@ body {
 nav {
   display: flex;
   justify-content: space-between;
-  padding: 20px 60px;
+  padding: 18px 60px;
   animation: fadeDown 0.8s ease;
+  position: sticky;
+  top: 0;
+  background-color: #0a0a12;
+  z-index: 100;
 }
 
 nav h2 {
