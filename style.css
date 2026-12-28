@@ -373,3 +373,12 @@ footer {
   opacity: 0.85;
   transform: scale(1.03);
 }
+
+/* navbar link hover */
+nav a {
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #a855f7;
+}
