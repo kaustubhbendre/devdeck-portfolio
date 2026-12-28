@@ -363,3 +363,13 @@ footer {
 .card:hover {
   transform: translateY(-5px);
 }
+
+/* button hover */
+.btn {
+  transition: 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+  transform: scale(1.03);
+}
