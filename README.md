@@ -1,32 +1,38 @@
-# Kaustubh Bendre Portfolio
+# Developer Portfolio 🚀
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-![Portfolio Preview](assets/portfolio-preview.png)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![GitHub Pages](https://img.shields.io/badge/GITHUB_PAGES-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 
 ## What is this?
 
-This is my personal portfolio website. It shows my expertise, skills, projects, and contact details.
+This simple, modern portfolio website is designed to showcase my expertise, skill sets, featured projects, resume, and contact details.
 
-View the live website: [DevDeck Portfolio](https://kaustubhbendre.github.io/devdeck-portfolio/)
+View the [Demo](https://kaustubhbendre.github.io/devdeck-portfolio/).
+
+**This portfolio is free to use, and no attribution is required.** You can fork or download this repository to customize it for your own use. Please don't forget to leave a ⭐ if you like this portfolio!
+
+![Portfolio Preview](assets/portfolio-preview.png)
 
 ## Features
 
-- Responsive design for mobile and desktop
-- Supports both dark and light modes
-- Animated hero section
-- Expertise and skills section
-- Projects section
-- Contact form section
+✅ Open source (free to use, no attribution required)  
+✅ Responsive design & mobile friendly  
+✅ Dark and light mode toggle  
+✅ Animated hero section with typing effect & wavy canvas background  
+✅ Expertise, Skills, and Projects showcase sections  
+✅ Working contact form powered by Formspree  
+✅ Zero build tools or frameworks required — pure HTML, CSS & JavaScript  
 
-## Projects
+## Featured Projects
 
-- [Sentinel AI](https://github.com/kaustubhbendre/sentinel-ai) ([Windows Release v2.0.0](https://github.com/kaustubhbendre/sentinel-ai/releases/latest))
-- Oro-Care
-- Royal Stay
-- [Runtime3D](https://github.com/kaustubhbendre/runtime3d) ([Live Demo](https://runtime3d.vercel.app))
+| Project | Description | Links |
+|---|---|---|
+| **Sentinel AI** | Privacy-first AI device diagnostic, security & 3-level safe repair software with Windows `.exe` | [GitHub](https://github.com/kaustubhbendre/sentinel-ai) · [Download](https://github.com/kaustubhbendre/sentinel-ai/releases/latest) |
+| **Runtime3D** | Interactive 3D & 2D runtime architecture visualizer & live data flow simulator | [GitHub](https://github.com/kaustubhbendre/runtime3d) · [Live Demo](https://runtime3d.vercel.app) |
+| **Oro-Care Dental** | Full-stack clinic website with appointment booking, auth & admin dashboard | [GitHub](https://github.com/kaustubhbendre/oro-care-dental) |
+| **Royal Stay Hotel** | Hotel management system built with ASP.NET, C# and SQL | [GitHub](https://github.com/kaustubhbendre/Royal-Stay-Hotel-Management-Website-pbl) |
 
 ## Quick Setup
 
@@ -34,3 +40,18 @@ View the live website: [DevDeck Portfolio](https://kaustubhbendre.github.io/devd
 
 ```bash
 git clone https://github.com/kaustubhbendre/devdeck-portfolio.git
+cd devdeck-portfolio
+```
+
+2. Open `index.html` in your browser (or use the VS Code **Live Server** extension).
+
+3. Customize your name, photo (`assets/profile.jpg`), resume (`assets/resume.pdf`), projects, and Formspree endpoint inside `index.html`.
+
+## Author
+
+**Kaustubh Bendre** — BSc IT, Mumbai University  
+[GitHub](https://github.com/kaustubhbendre) · [LinkedIn](https://www.linkedin.com/in/kaustubh-bendre-47b0502a9/)
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
