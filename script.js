@@ -117,3 +117,14 @@ function drawLines() {
 }
 
 drawLines();
+
+// hero name moves down on scroll
+const heroName = document.querySelector(".hero h1");
+
+window.addEventListener("scroll", function () {
+  const y = window.scrollY;
+  if (y < 600) {
+    heroName.style.transform = "translateY(" + y * 0.35 + "px)";
+    heroName.style.opacity = 1 - y / 700;
+  }
+});
