@@ -718,3 +718,37 @@ crad h3 {
 .card h3:hover {
   color: #a855f7;
 }
+
+/*light mode */
+#theme-btn {
+  background: none;
+  box-shadow: none;
+  color: white;
+  cursor: pointer;
+  padding: 5px;
+}
+
+body.light {
+  background: white;
+  color: black;
+}
+
+body.light nav {
+  background: white;
+}
+
+body.light nav a,
+body.light #theme-btn {
+  color: black;
+}
+
+body.light .card {
+  background: #f3f4f6;
+  color: black;
+}
+
+body.light input, 
+body.light textarea {
+  background: white;
+  color: black;
+}

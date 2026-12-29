@@ -75,3 +75,20 @@ document.addEventListener("mousemove", function (e) {
   glow.style.left = e.clientX + "px";
   glow.style.top = e.clientY + "px";
 });
+
+// dark light mode
+let themeBtn = document.getElementById("theme-btn");
+
+let sunIcon = [STRIPPED 262 bytes];
+
+let moonIcon = [STRIPPED 169 bytes];
+
+themeBtn.addEventListener("click", function () {
+  document.body.classList.toggle("light");
+
+  if (document.body.classList.contains("light")) {
+    themeBtn.innerHTML = moonIcon;
+  } else {
+    themeBtn.innerHTML = sunIcon;
+  }
+});
