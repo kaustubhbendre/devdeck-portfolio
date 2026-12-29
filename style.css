@@ -686,3 +686,16 @@ input:focus, textarea:focus {
   transform: translate(-50%, -50%);
   z-index: 0;
 }
+
+/* project card hover */
+.card span {
+  display: inline-block;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card span:hover {
+  background: #7c3aed;
+  color: white;
+  transform: translateY(-3px);
+}
