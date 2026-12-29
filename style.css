@@ -460,3 +460,26 @@ nav a:hover {
 .hero img {
   animation: fadeUp 1s ease 0.5s both, floatPhoto 3s ease-in-out 1.6s infinite;
 }
+
+/* background glow */
+body::before {
+  content: "";
+  position: fixed;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(124, 58, 237, 0.35), transparent 70%);
+  top: -150px;
+  right: -100px;
+  z-index: -1;
+  pointer-events: none;
+  animation: glowMove 8s ease-in-out infinite alternate;
+}
+
+@keyframes glowMove {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(-120px, 80px);
+  }
+}
