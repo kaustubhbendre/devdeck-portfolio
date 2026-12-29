@@ -67,3 +67,11 @@ form.addEventListener("submit", function (e) {
       form.reset();
     });
 });
+
+// mouse glow 
+let glow = document.querySelector(".mouse-glow");
+
+document.addEventListener("mousemove", function (e) {
+  glow.style.left = e.clientX + "px";
+  glow.style.top = e.clientY + "px";
+}
