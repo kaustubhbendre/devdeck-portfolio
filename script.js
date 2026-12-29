@@ -79,16 +79,41 @@ document.addEventListener("mousemove", function (e) {
 // dark light mode
 let themeBtn = document.getElementById("theme-btn");
 
-let sunIcon = [STRIPPED 262 bytes];
-
-let moonIcon = [STRIPPED 169 bytes];
-
 themeBtn.addEventListener("click", function () {
   document.body.classList.toggle("light");
+});
+
+// background wavy lines
+let canvas = document.getElementById("lines");
+let ctx = canvas.getContext("2d");
+let move = 0;
+
+function drawLines() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
 
   if (document.body.classList.contains("light")) {
-    themeBtn.innerHTML = moonIcon;
+    ctx.strokeStyle = "rgba(0, 0, 0, 0.14)";
   } else {
-    themeBtn.innerHTML = sunIcon;
+    ctx.strokeStyle = "rgba(160, 160, 255, 0.16)";
   }
-});
+
+  for (let y = 0; y < canvas.height; y += 28) {
+    ctx.beginPath();
+    for (let x = 0; x <= canvas.width; x += 10) {
+      let wave = Math.sin(x * 0.01 + y * 0.02 + move) * 18;
+      if (x == 0) {
+        ctx.moveTo(x, y + wave);
+      } else {
+        ctx.lineTo(x, y + wave);
+      }
+    }
+    ctx.stroke();
+  }
+
+  move += 0.01;
+  requestAnimationFrame(drawLines);
+}
+
+drawLines();
