@@ -651,3 +651,26 @@ input:focus, textarea:focus {
   border-color: #a855f7;
   box-shadow: 0 0 15px rgba(168, 85, 247, 0.45);
 }
+
+/* scroll down arrow */
+.hero {
+  position: relative;
+}
+
+.scroll-down {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  color: #a855f7;
+  font-size: 28px;
+  animation: bounceArrow 1.5s ease-in-out infinite;
+}
+
+@keyframes bounceArrow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+}
