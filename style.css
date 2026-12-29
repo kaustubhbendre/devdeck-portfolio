@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap');
 html {
   scroll-behavior: smooth;
 }
@@ -1045,4 +1046,261 @@ form textarea {
 
 form button {
   margin-top: 18px;
+}
+
+/* navbar one line align like template */
+nav {
+  display: flex;
+  align-items: center;
+  height: 64px;
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+nav button {
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+}
+
+nav a {
+  margin-left: 28px;
+  line-height: 1;
+}
+
+nav a:first-of-type {
+  margin-left: auto;
+}
+
+body.light-mode nav,
+body.light nav {
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* remove navbar line */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+nav,
+body.light-mode nav,
+body.light nav {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* remove blank area behind contact form */
+form {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+/* hero like template */
+.hero-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 45px;
+  text-align: left;
+  padding: 40px 20px;
+}
+
+.hero-photo {
+  width: 185px;
+  height: 185px;
+  border-radius: 50%;
+  object-fit: cover;
+  filter: grayscale(100%);
+  flex-shrink: 0;
+}
+
+.hero-text h1 {
+  font-size: 58px;
+  margin: 12px 0 6px;
+  line-height: 1.1;
+}
+
+.hero-text h2 {
+  font-size: 26px;
+  font-weight: 500;
+  margin: 0 0 20px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 16px;
+}
+
+.social-icons a {
+  color: inherit;
+  display: inline-flex;
+}
+
+@media (max-width: 768px) {
+  .hero-main {
+    flex-direction: column;
+    text-align: center;
+    gap: 22px;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .hero-text h1 {
+    font-size: 40px;
+  }
+}
+
+/* navbar heading ko cover na kare */
+html {
+  scroll-padding-top: 95px;
+}
+
+section {
+  scroll-margin-top: 95px;
+}
+
+/* final fix, remove double gap */
+html {
+  scroll-padding-top: 0 !important;
+}
+
+section:not(.hero) {
+  min-height: calc(100vh - 62px);
+  scroll-margin-top: 62px !important;
+  justify-content: flex-start !important;
+  padding-top: 30px !important;
+  padding-bottom: 60px;
+  box-sizing: border-box;
+}
+
+/* final fix, remove double gap */
+html {
+  scroll-padding-top: 0 !important;
+}
+
+section:not(.hero) {
+  scroll-margin-top: 62px !important;
+  justify-content: flex-start !important;
+  padding-top: 30px !important;
+}
+
+/* projects and contact proper position */
+#projects h2,
+#contact h2 {
+  text-align: center;
+  width: 100%;
+  margin: 0 auto 35px;
+}
+
+#projects > div {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+#contact form {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+#contact textarea {
+  height: 160px !important;
+  min-height: 160px !important;
+  resize: none;
+}
+
+@media (max-width: 768px) {
+  #projects > div {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 3 projects in one line, new project goes down */
+.project-box {
+  grid-template-columns: repeat(3, 1fr) !important;
+  max-width: 1100px !important;
+  gap: 22px !important;
+}
+
+.project-box .project-img {
+  height: 140px !important;
+}
+
+@media (max-width: 900px) {
+  .project-box {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .project-box {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* remove up arrow button */
+#topBtn,
+#backToTop,
+.top-btn,
+.back-to-top,
+.scroll-top {
+  display: none !important;
+}
+
+/* proper font for full website */
+body,
+button,
+input,
+textarea {
+  font-family: "Segoe UI", Arial, sans-serif !important;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Segoe UI", Arial, sans-serif !important;
+  letter-spacing: 0.5px;
+}
+
+section h2 {
+  font-size: 38px;
+  font-weight: 700;
+}
+
+p,
+li,
+a {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* font style only, no extra space */
+body,
+button,
+input,
+textarea {
+  font-family: 'Inter', Arial, sans-serif !important;
+  letter-spacing: normal !important;
+  line-height: normal !important;
+}
+
+h1,
+h2,
+h3,
+nav a {
+  font-family: 'Poppins', Arial, sans-serif !important;
+  letter-spacing: normal !important;
 }
