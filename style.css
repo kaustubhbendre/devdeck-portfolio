@@ -402,3 +402,15 @@ nav a:hover {
   background: #7c3aed;
   border-radius: 10px;
 }
+
+/* back to top button */
+.top-btn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: #7c3aed;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 50%;
+  text-decoration: none;
+}
