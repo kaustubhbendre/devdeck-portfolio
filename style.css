@@ -510,3 +510,20 @@ body::after {
 .card:nth-child(3) {
   transition-delay: 0.4s;
 }
+
+/* skill bar animation */
+.fill {
+  transform-origin: left;
+  animation: growBar linear both;
+  animation-timeline: view();
+  animation-range: entry 0% cover 40%;
+}
+
+@keyframes growBar {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
