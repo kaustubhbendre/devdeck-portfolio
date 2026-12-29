@@ -382,3 +382,10 @@ nav a {
 nav a:hover {
   color: #a855f7;
 }
+
+/* text selection color */
+::selection {
+  background: #7c3aed;
+  color: white;
+}
+
