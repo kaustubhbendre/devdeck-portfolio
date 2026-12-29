@@ -570,3 +570,18 @@ nav {
     opacity: 0;
   }
 }
+
+/* button gradient */
+button {
+  background: linear-gradient(90deg, #7c3aed, #2563eb, #7c3aed);
+  background-size: 200% auto;
+  color: white;
+  border: none;
+  transition: 0.4s;
+}
+
+button:hover {
+  background-position: right center;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(124, 58, 237, 0.4);
+}
