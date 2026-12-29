@@ -554,3 +554,19 @@ section h2 {
 nav {
   animation: fadeDown 0.8s ease both;
 }
+
+/* typing cursor */
+#typing::after {
+  content: "|";
+  color: #a855f7;
+  animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
