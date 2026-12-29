@@ -434,9 +434,12 @@ nav a:hover {
 }
 
 @keyframes nameColor {
-  0%, 100% {
+
+  0%,
+  100% {
     background-position: left center;
   }
+
   50% {
     background-position: right center;
   }
@@ -476,9 +479,12 @@ nav a:hover {
 }
 
 @keyframes photoGlow {
-  0%, 100% {
+
+  0%,
+  100% {
     box-shadow: 0 0 25px rgba(124, 58, 237, 0.45);
   }
+
   50% {
     box-shadow: 0 0 55px rgba(37, 99, 235, 0.65);
   }
@@ -646,7 +652,8 @@ input textarea {
   transition: 0.3s;
 }
 
-input:focus, textarea:focus {
+input:focus,
+textarea:focus {
   outline: none;
   border-color: #a855f7;
   box-shadow: 0 0 15px rgba(168, 85, 247, 0.45);
@@ -667,9 +674,12 @@ input:focus, textarea:focus {
 }
 
 @keyframes bounceArrow {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0);
   }
+
   50% {
     transform: translateY(10px);
   }
@@ -698,4 +708,13 @@ input:focus, textarea:focus {
   background: #7c3aed;
   color: white;
   transform: translateY(-3px);
+}
+
+/* project title hover */
+crad h3 {
+  transition: 0.3s;
+}
+
+.card h3:hover {
+  color: #a855f7;
 }
