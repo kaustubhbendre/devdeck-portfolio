@@ -1,24 +1,16 @@
-// for typing words in hero
-let words = ["Full Stack Developer", "Python Developer", "Web Developer"];
-let a = 0;
-let b = 0;
+const typingText = document.getElementById("typing");
+const fullText = "Full Stack Developer";
+let letterIndex = 0;
 
-function typing() {
-  let word = words[a];
-  document.getElementById("typing").textContent = word.slice(0, b);
-  b++;
-
-  if (b > word.length) {
-    b = 0;
-    a++;
-    if (a == words.length) a = 0;
-    setTimeout(typing, 1200);
-  } else {
-    setTimeout(typing, 90);
+function typeOnce() {
+  if (letterIndex < fullText.length) {
+    typingText.textContent += fullText.charAt(letterIndex);
+    letterIndex++;
+    setTimeout(typeOnce, 90);
   }
 }
 
-typing();
+typeOnce();
 
 // animation when scrolling
 let cards = document.querySelectorAll(".card");
