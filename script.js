@@ -45,3 +45,25 @@ let skillObserver = new IntersectionObserver(function (entries) {
 });
 
 skillObserver.observe(skillsSection);
+
+// contact form message
+let form=document.getElementById("contact-form");
+let msg=document.getElementById("form-msg");
+
+form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    fetch(form.action, {
+
+      method: "POST",
+      body: new FormData(form),
+      headers: {
+        Accept: "application/json"
+      }
+
+    }).then(function () {
+      msg.innerText="Message sent successfully";
+      msg.style.color="#a855f7";
+      form.reset();
+    });
+});
