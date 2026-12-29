@@ -916,3 +916,43 @@ body.light .expertise-card .tags span {
   background: #e9d5ff;
   color: #4c1d95;
 }
+
+/* projects 2 column */
+.project-box {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.project-box .card {
+  text-align: left;
+}
+
+.project-img {
+  height: 200px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+}
+
+.project-box .card:nth-child(2) .project-img {
+  background: linear-gradient(135deg, #0891b2, #22c55e);
+}
+
+.project-box .card:nth-child(3) .project-img {
+  background: linear-gradient(135deg, #db2777, #f59e0b);
+}
+
+@media (max-width: 768px) {
+  .project-box {
+    grid-template-columns: 1fr;
+  }
+}
