@@ -23,7 +23,7 @@ View the live website: [DevDeck Portfolio](https://kaustubhbendre.github.io/devd
 
 ## Projects
 
-- Sentinel-AI
+- [Sentinel AI](https://github.com/kaustubhbendre/sentinel-ai) ([Windows Release v2.0.0](https://github.com/kaustubhbendre/sentinel-ai/releases/latest))
 - Oro-Care
 - Royal Stay
 - [Runtime3D](https://github.com/kaustubhbendre/runtime3d) ([Live Demo](https://runtime3d.vercel.app))
