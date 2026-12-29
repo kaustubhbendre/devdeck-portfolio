@@ -617,3 +617,14 @@ button:hover {
 .card:hover::before {
   left: 130%;
 }
+
+/* input focus */
+input textarea {
+  transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #a855f7;
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.45);
+}
