@@ -415,3 +415,25 @@ nav a:hover {
   border-radius: 50%;
   text-decoration: none;
 }
+
+// contact form message
+let form=document.getElementById("contact-form");
+let msg=document.getElementById("form-msg");
+
+form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    fetch(form.action, {
+
+      method: "POST",
+      body: new FormData(form),
+      headers: {
+        Accept: "application/json"
+      }
+
+    }).then(function () {
+      msg.innerText="Message sent successfully";
+      msg.style.color="#a855f7";
+      form.reset();
+    });
+});
