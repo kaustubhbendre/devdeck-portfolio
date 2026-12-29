@@ -527,3 +527,14 @@ body::after {
     transform: scaleX(1);
   }
 }
+
+/* section heading animation */
+section h2 {
+  animation: fadeUp linear both;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+
+.hero h2 {
+  animation: fadeUp 0.8s ease 0.4s both;  
+}
