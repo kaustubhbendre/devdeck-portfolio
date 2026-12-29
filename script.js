@@ -48,8 +48,12 @@ document.addEventListener("mousemove", (e) => {
 });
 
 // dark / light mode
-document.getElementById("theme-btn").addEventListener("click", () => {
+const themeBtn = document.getElementById("theme-btn");
+
+themeBtn.addEventListener("click", () => {
   document.body.classList.toggle("light");
+  themeBtn.textContent = document.body.classList.contains("light") ? "☾" : "☀";
+  themeBtn.style.fontSize = "20px";
 });
 
 // background wavy lines
