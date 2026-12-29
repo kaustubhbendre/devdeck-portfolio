@@ -483,3 +483,17 @@ body::before {
     transform: translate(-120px, 80px);
   }
 }
+
+/* blue glow */
+body::after {
+  content: "";
+  position: fixed;
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.28), transparent 70%);
+  bottom: -150px;
+  left: -100px;
+  z-index: -1;
+  pointer-events: none;
+  animation: glowMove 10s ease-in-out infinite alternate-reverse;
+}
