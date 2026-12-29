@@ -31,7 +31,7 @@ View the [Demo](https://kaustubhbendre.github.io/devdeck-portfolio/).
 |---|---|---|
 | **Sentinel AI** | Privacy-first AI device diagnostic, security & 3-level safe repair software with Windows `.exe` | [GitHub](https://github.com/kaustubhbendre/sentinel-ai) · [Download](https://github.com/kaustubhbendre/sentinel-ai/releases/latest) |
 | **Runtime3D** | Interactive 3D & 2D runtime architecture visualizer & live data flow simulator | [GitHub](https://github.com/kaustubhbendre/runtime3d) · [Live Demo](https://runtime3d.vercel.app) |
-| **Oro-Care Dental** | Full-stack clinic website with appointment booking, auth & admin dashboard | [GitHub](https://github.com/kaustubhbendre/oro-care-dental) |
+| **Oro-Care Dental** | Full-stack clinic website with appointment booking, auth & admin dashboard | [GitHub](https://github.com/kaustubhbendre/oro-care-dental) · [Live Demo](https://oro-care-dental.vercel.app) |
 | **Royal Stay Hotel** | Hotel management system built with ASP.NET, C# and SQL | [GitHub](https://github.com/kaustubhbendre/Royal-Stay-Hotel-Management-Website-pbl) |
 
 ## Quick Setup
