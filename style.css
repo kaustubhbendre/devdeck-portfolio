@@ -433,8 +433,22 @@ nav a:hover {
   animation: fadeUp 0.8s ease both;
 }
 
+@keyframes nameColor {
+  0%, 100% {
+    background-position: left center;
+  }
+  50% {
+    background-position: right center;
+  }
+}
+
 .hero h1 {
-  animation: fadeUp 0.8s ease 0.2s both;
+  background: linear-gradient(90deg, white, #a855f7, #3b82f6, white);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: fadeUp 0.8s ease 0.2s both, nameColor 5s ease-in-out infinite;
 }
 
 .hero h2 {
