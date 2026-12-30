@@ -7,7 +7,7 @@
 
 ## What is this?
 
-This simple, modern portfolio website is designed to showcase my expertise, skill sets, featured projects, resume, and contact details.
+This simple, modern portfolio website showcases my work as a **B.Sc. IT student (3rd Year, 6th Semester)** at the University of Mumbai — highlighting core skills (**Python, Java, JavaScript, SQL**), featured projects, and contact details.
 
 View the [Demo](https://kaustubhbendre.github.io/devdeck-portfolio/).
 
