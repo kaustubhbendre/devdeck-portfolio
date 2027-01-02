@@ -55,3 +55,14 @@ cd devdeck-portfolio
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+
+
+
+## Awards & Recognition
+
+- **1st Position — Code ka Parinaam**, INNOVIX (Shubharambh Intercollegiate Fest), St. Arnold's Night Degree College of Arts and Commerce, University of Mumbai (Dec 2, 2026)
+
+## Additional Projects
+
+- **DataFlow Studio** — [GitHub](https://github.com/kaustubhbendre/dataflow-studio) · [Live Demo](https://kaustubhbendre.github.io/dataflow-studio/)
